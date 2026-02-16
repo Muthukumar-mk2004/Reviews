@@ -6,10 +6,9 @@ import nltk
 from nltk.stem import PorterStemmer
 
 # Download stopwords if not already downloaded
-try:
-    nltk.data.find('corpora/stopwords')
-except nltk.downloader.DownloadError:
-    nltk.download('stopwords')
+
+nltk.download('stopwords')
+
 
 from nltk.corpus import stopwords
 
